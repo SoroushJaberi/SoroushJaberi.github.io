@@ -22,7 +22,7 @@ export const education: Education[] = [
     gpa: '19.58 / 20',
     facts: [
       'GPA 19.58 / 20',
-      'Thesis defense expected January 2027',
+      'Thesis defense expected March 2027',
       'Supervisor: Dr. Amineh Amini. Co-advisor: Dr. Hadi Saboohi',
     ],
     coursework: [
@@ -53,7 +53,7 @@ export const thesis = {
   title: 'Improving sentiment classification of Persian text using transformer-based and lexicon-based methods',
   supervisor: 'Dr. Amineh Amini',
   coAdvisor: 'Dr. Hadi Saboohi',
-  status: 'Defense expected January 2027',
+  status: 'Defense expected March 2027',
 };
 
 export type Role = {
@@ -242,7 +242,7 @@ export const timeline: TimelineYear[] = [
     events: [
       {
         title: 'M.Sc. thesis defense',
-        text: 'Expected in January: sentiment classification of Persian text with transformer-based and lexicon-based methods.',
+        text: 'Expected in March: sentiment classification of Persian text with transformer-based and lexicon-based methods.',
       },
     ],
   },
