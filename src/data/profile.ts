@@ -21,7 +21,7 @@ export const education: Education[] = [
     period: '2023 – present',
     gpa: '19.58 / 20',
     facts: [
-      'GPA 19.58 / 20 (4.0 / 4.0 by course-by-course conversion)',
+      'GPA 19.58 / 20',
       'Thesis defense expected January 2027',
       'Supervisor: Dr. Amineh Amini. Co-advisor: Dr. Hadi Saboohi',
     ],
@@ -37,8 +37,8 @@ export const education: Education[] = [
     period: '2019 – 2023',
     gpa: '17.97 / 20',
     facts: [
-      'GPA 17.97 / 20 (3.74 / 4.0 by course-by-course conversion)',
-      '3.81 / 4.0 over the last two years',
+      'GPA 17.97 / 20',
+      '18.43 / 20 over the last two years',
     ],
     coursework: [
       { name: 'Artificial Intelligence', grade: '20 / 20' },
