@@ -50,7 +50,7 @@ export const education: Education[] = [
 ];
 
 export const thesis = {
-  title: 'Improving sentiment classification of Persian text using transformer-based and lexicon-based methods',
+  title: 'When Users Don’t Write Formally: Register Shift, Silent Failure, and Compute-Aware Mitigation in Persian Retrieval-Augmented Question Answering',
   supervisor: 'Dr. Amineh Amini',
   coAdvisor: 'Dr. Hadi Saboohi',
   status: 'Defense expected March 2027',
@@ -242,7 +242,7 @@ export const timeline: TimelineYear[] = [
     events: [
       {
         title: 'M.Sc. thesis defense',
-        text: 'Expected in March: sentiment classification of Persian text with transformer-based and lexicon-based methods.',
+        text: 'Expected in March: what happens to Persian question answering with retrieval when users write colloquially.',
       },
     ],
   },
